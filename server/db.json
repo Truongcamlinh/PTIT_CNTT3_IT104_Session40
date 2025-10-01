@@ -1,0 +1,81 @@
+{
+  "categories": [
+    {
+      "name": "Booksa",
+      "description": "Various genres of books",
+      "status": "inactive",
+      "id": "2"
+    },
+    {
+      "id": "3",
+      "name": "Clothing",
+      "description": "Apparel and accessories",
+      "status": "active"
+    },
+    {
+      "id": "4",
+      "name": "Home & Kitchen",
+      "description": "Household items",
+      "status": "active"
+    },
+    {
+      "id": "fb45d810-43ba-4413-bb0d-08a74f765032",
+      "name": "Game Casea",
+      "description": "\nFYOUNG Carrying Case Accessories for",
+      "status": "active"
+    },
+    {
+      "name": "a",
+      "description": "a",
+      "status": "active",
+      "id": "RCdEPKm"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "code": "P1001",
+      "name": "Smartphone",
+      "category": "Electronics",
+      "price": 699.99,
+      "image": "https://res.cloudinary.com/dyqvxjcfp/image/upload/v1759192980/main-sample.png",
+      "status": "active"
+    },
+    {
+      "id": "2",
+      "code": "P1002",
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 999.99,
+      "image": "https://res.cloudinary.com/dyqvxjcfp/image/upload/v1759192980/cld-sample-5.jpg",
+      "status": "active"
+    },
+    {
+      "id": "3",
+      "code": "P2001",
+      "name": "Novel Book",
+      "category": "Books",
+      "price": 19.99,
+      "image": "https://res.cloudinary.com/dyqvxjcfp/image/upload/v1759192979/cld-sample-3.jpg",
+      "status": "inactive"
+    },
+    {
+      "id": "4",
+      "code": "P3001",
+      "name": "T-Shirt",
+      "category": "Clothing",
+      "price": 15.99,
+      "image": "https://res.cloudinary.com/dyqvxjcfp/image/upload/v1759192980/cld-sample-4.jpg",
+      "status": "active"
+    },
+    {
+      "id": "5",
+      "code": "P4001",
+      "name": "Blender",
+      "category": "Home & Kitchen",
+      "price": 52,
+      "image": "https://res.cloudinary.com/dyqvxjcfp/image/upload/v1759192979/cld-sample-2.jpg",
+      "status": "active"
+    }
+  ]
+}
